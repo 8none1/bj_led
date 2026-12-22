@@ -1,0 +1,46 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "data": {
+                    "mac": "Gerät:",
+                    "name": "Name"
+                },
+                "title": "Wähle ein Gerät aus."
+            },
+            "validate": {
+                "data": {
+                    "retry": "Verbindung erneut prüfen?",
+                    "flicker": "Hat das Licht geblinkt?"
+                },
+                "title": "Verbindung prüfen"
+            },
+            "manual": {
+                "data": {
+                    "mac": "BJ_LED-Gerät:",
+                    "name": "Name"
+                },
+                "title": "Bluetooth-MAC-Adresse eingeben"
+            }
+        },
+        "error": {
+            "connect": "Verbindung nicht möglich"
+        },
+        "abort": {
+            "cannot_validate": "Überprüfung fehlgeschlagen",
+            "cannot_connect": "Verbindung nicht möglich",
+            "already_configured": "Gerät bereits eingerichtet"
+        }
+    },
+    "options": {
+        "step": {
+            "user": {
+                "data": {
+                    "reset": "Farbe beim Einschalten der LED zurücksetzen",
+                    "delay": "Verzögerung bis zur Trennung (0 für dauerhafte Verbindung)"
+                }
+            }
+        }
+    },
+    "title": "BJ_LED"
+}
